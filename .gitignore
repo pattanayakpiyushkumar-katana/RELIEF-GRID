@@ -1,0 +1,27 @@
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# SQLite database files & backups
+*.db
+*.db.bak
+*.sqlite
+*.sqlite3
+
+# Archives / bundles
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+dist/
+.vite/
